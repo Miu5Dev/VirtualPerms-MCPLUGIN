@@ -1,0 +1,5 @@
+name: Virtual Perms
+version: '${version}'
+
+main: org.awarium.virtualPerms.VirtualPerms
+api-version: '26.1'
